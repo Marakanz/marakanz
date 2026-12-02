@@ -6,7 +6,7 @@
 
 ## 💼 About Me
 
-🎓 I'm currently pursuing a **B.Sc. in Computer Science** at the University of Manitoba (Expected Dec 2026).  
+🎓 I'm currently pursuing a **B.Sc. in Computer Science** at the University of Manitoba (Expected July 2027).  
 💻 I have industry experience as a **Software Engineering Intern** where I contributed to frontend and backend systems, real-time features, and scalable cloud deployments.  
 🛠️ I enjoy working across the stack—from intuitive UIs to resilient backend infrastructure. In my freetime you can catch me organizing interview prep sessions 💻 or playing soccer.
 
